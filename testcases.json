@@ -1,0 +1,19 @@
+[
+    {
+        "id": "TC-INV-003",
+        "module": "Inventory - Add to Cart",
+        "description": "Memastikan bahwa tombol \"Add to Cart\" menambahkan produk ke keranjang",
+        "pre-condition": "User berhasil login dan berada di halaman inventory",
+        "test-steps": [
+            "Login ke aplikasi",
+            "Klik tombol \"Add to Cart\" pada produk pertama"
+        ],
+        "test-data": {
+            "username": "standard_user",
+            "password": "secret_sauce"
+        },
+        "expected": "Ikon keranjang menunjukan angka 1 dan tombol berubah menjadi \"Remove\"",
+        "priority": "high",
+        "isPositive": true
+    }
+]
